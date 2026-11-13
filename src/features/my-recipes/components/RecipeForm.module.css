@@ -26,7 +26,7 @@
   margin-bottom: var(--space-1);
   font-family: var(--font-display);
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .legend + * {
@@ -34,10 +34,8 @@
 }
 
 .counter {
-  color: var(--color-text-muted);
-  font-family: var(--font-sans);
-  font-size: 1rem;
-  font-weight: 500;
+  color: var(--color-primary);
+  font-variant-numeric: tabular-nums;
 }
 
 .row {
@@ -105,8 +103,11 @@
   place-items: center;
   width: 1.75rem;
   height: 2.75rem;
-  color: var(--color-text-muted);
-  font-weight: 700;
+  color: var(--color-primary);
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
 }
 
 .actions {

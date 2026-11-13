@@ -1,7 +1,7 @@
 .switcher {
   display: inline-flex;
   gap: 2px;
-  padding: 3px;
+  padding: 2px;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-pill);
   background: var(--color-surface-2);
@@ -32,8 +32,7 @@
   filter: grayscale(0.7);
   transition:
     opacity var(--transition),
-    filter var(--transition),
-    transform var(--transition);
+    filter var(--transition);
 }
 
 .flag svg {
@@ -61,7 +60,6 @@
 .option[aria-checked='true'] .flag {
   opacity: 1;
   filter: none;
-  transform: scale(1.05);
 }
 
 .option:focus-visible {

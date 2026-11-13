@@ -14,7 +14,7 @@
 }
 
 .dialog[open] {
-  animation: pop 160ms ease-out;
+  animation: pop 200ms var(--ease);
 }
 
 .content {
@@ -24,7 +24,7 @@
 }
 
 .title {
-  font-size: 1.35rem;
+  font-size: 1.25rem;
 }
 
 .description {

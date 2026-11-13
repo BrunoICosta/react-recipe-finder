@@ -15,8 +15,8 @@
   height: 3.5rem;
   margin-bottom: var(--space-2);
   border-radius: 50%;
-  background: var(--color-primary-soft);
-  color: var(--color-primary);
+  background: var(--color-surface-2);
+  color: var(--color-text-muted);
 }
 
 .error .icon {

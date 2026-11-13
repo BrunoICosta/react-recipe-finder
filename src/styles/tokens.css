@@ -25,7 +25,9 @@
   --shadow-md: 0 6px 18px rgb(43 33 24 / 10%);
   --shadow-lg: 0 18px 40px rgb(43 33 24 / 14%);
 
+  --radius-xs: 6px;
   --radius-sm: 8px;
+  --radius-control: 10px;
   --radius-md: 14px;
   --radius-lg: 22px;
   --radius-pill: 999px;
@@ -41,7 +43,8 @@
 
   --container: 72rem;
   --header-height: 4rem;
-  --transition: 160ms ease;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 160ms var(--ease);
   --focus-ring: 0 0 0 3px var(--color-bg), 0 0 0 5px var(--color-primary);
 }
 
